@@ -79,6 +79,7 @@ für die **Nahverkehr Schwerin GmbH** (KRITIS-Sektor Verkehr) – geschätzter A
 | 20 | `20_de_facto_vergabe_klage.md` | Klageschrift De-facto-Vergabe |
 | 21 | `21_bsi_it_sig2_kritis_analyse.md` | BSI IT-SIG 2.0 / KRITIS-Rechtliche Analyse |
 | 22 | `22_kostenrechnung_verfahren.md` | Kostenrechnung und Verfahrenskosten |
+| 23 | `23_beschwerdeerwiderung_cybershield_olg.md` | Beschwerdeerwiderung CyberShield Verg 18/26 |
 
 ## Anlagen
 
